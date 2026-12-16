@@ -761,3 +761,20 @@ button, a {
     animation-duration: 0.01ms !important;
   }
 }
+.profile-image {
+  width: 320px;
+  height: 380px;
+  max-width: 100%;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 20px;
+  display: block;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .profile-image {
+    width: 260px;
+    height: 310px;
+  }
+}
