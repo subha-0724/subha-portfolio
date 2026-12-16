@@ -167,9 +167,8 @@ function App() {
           <div className="hero-image-wrapper">
             <div className="image-decoration"></div>
             <img
-              src="/images/profile.jpg"
-              alt="Subha B."
-              className="profile-image"
+               src={`${import.meta.env.BASE_URL}images/profile.jpg`}
+               alt="Profile"
             />
             <div className="image-caption">
               <span>01 — INTRODUCTION</span>
